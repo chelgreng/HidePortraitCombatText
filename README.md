@@ -1,14 +1,14 @@
 # HidePortraitCombatText
 
-Hides damage, heals, critical hits, misses, dodges and other combat feedback over the default **player portrait** in World of Warcraft Forever. Scrolling combat text, enemy damage numbers and other unit frames keep their existing behavior. Suppression is enabled by default and has no addon dependencies.
+Hides damage, heals, critical hits, misses, dodges and other combat feedback over the default **player portrait** in World of Warcraft Forever. Scrolling combat text, enemy damage numbers and other unit frames keep their existing behavior. The addon leaves combat text CVars, including `WorldTextScale_v2`, untouched. Suppression is enabled by default and has no addon dependencies.
 
-**Version** `0.1.0-alpha` · **Client target** WoW Forever 1.60.1 · **TOC interface** `16001`
+**Version** `1.0.0` · **Client target** WoW Forever 1.60.1 · **TOC interface** `16001`
 
 ## Install and use
 
-1. Extract `HidePortraitCombatText-0.1.0-alpha.zip` into `World of Warcraft/_forever_/Interface/AddOns/`. If you have more than one WoW install, use the Forever installation selected by your launcher.
+1. Extract `HidePortraitCombatText-1.0.0.zip` into `World of Warcraft/_forever_/Interface/AddOns/`. If you have more than one WoW install, use the Forever installation selected by your launcher.
 2. Check that `HidePortraitCombatText.toc` is directly inside `AddOns/HidePortraitCombatText/`.
-3. Start WoW Forever and check that **HidePortraitCombatText** is enabled in the AddOns list. Enter the game to activate suppression.
+3. Start WoW Forever and check that **HidePortraitCombatText** is enabled under **Combat** in the AddOns list. Enter the game to activate suppression.
 
 | Command | Action |
 | --- | --- |
@@ -44,7 +44,7 @@ bash scripts/package.sh
 
 The tests model Blizzard’s feedback call, default and saved settings, delayed initialization, unknown or inaccessible regions, and the slash commands. For an in-game check, compare incoming damage and healing with suppression on and off, confirm that scrolling text and enemy numbers still appear when enabled in game, and move/save the player frame in Edit Mode. Repeat after `/reload` and a full logout/login.
 
-The GitHub Actions workflow runs checks and builds the CurseForge-ready ZIP on pull requests, version tags and manual runs. It uploads the ZIP as an Actions artifact. Upload the inner `HidePortraitCombatText-0.1.0-alpha.zip` to CurseForge, selecting the Forever game version. The ZIP contains one top-level `HidePortraitCombatText/` folder with the TOC, Lua source and MIT license.
+The GitHub Actions workflow runs checks and builds the CurseForge-ready ZIP on pull requests, version tags and manual runs. Download `HidePortraitCombatText-1.0.0.zip` from the GitHub release or extract it from the Actions artifact. Upload that ZIP to CurseForge and select the Forever game version. The ZIP contains one top-level `HidePortraitCombatText/` folder with the TOC, Lua source and MIT license.
 
 ## License
 
