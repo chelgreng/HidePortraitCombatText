@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: HidePortraitCombatText
+## Notes: Hides combat feedback over the default player portrait.
+## Author: chelgreng
+## Version: 0.1.0-alpha
+## DefaultState: enabled
+## SavedVariables: HidePortraitCombatTextDB
+
+HidePortraitCombatText.lua
