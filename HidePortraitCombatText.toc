@@ -1,8 +1,9 @@
 ## Interface: 16001
 ## Title: HidePortraitCombatText
+## Category: Combat
 ## Notes: Hides combat feedback over the default player portrait.
 ## Author: chelgreng
-## Version: 0.1.0-alpha
+## Version: 1.0.0
 ## DefaultState: enabled
 ## SavedVariables: HidePortraitCombatTextDB
 
